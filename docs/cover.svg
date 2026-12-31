@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="180" viewBox="0 0 1040 180" role="img" aria-label="MPEG-TS audio">
+<rect width="1040" height="180" rx="18" fill="#101c30"/>
+<g font-family="Verdana, sans-serif">
+<text x="48" y="61" fill="#bbacff" font-size="18" letter-spacing="3">PYTHON · FFMPEG</text>
+<text x="46" y="126" fill="#f7faff" font-size="50" font-weight="bold">MPEG-TS audio</text>
+</g>
+<path d="M0 43v14 M12 19v62 M24 8v84 M36 17v66 M48 39v22 M60 27v46 M72 20v60 M84 26v48 M96 39v22 M108 39v22 M120 38v24 M132 43v14 M144 42v16 M156 40v20 M168 31v38 M180 25v50 M192 31v38 M204 39v22 M216 19v62 M228 11v78 M240 21v58 M252 42v16 M264 17v66 M276 7v86 M288 17v66" transform="translate(682 40)" stroke="#bbacff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
