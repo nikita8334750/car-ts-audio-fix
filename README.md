@@ -6,6 +6,17 @@
 
 [Исходный код](src/car_ts_audio_fix/cli.py) · [Скачать ZIP](https://github.com/nikita8334750/car-ts-audio-fix/archive/refs/heads/main.zip) · [Каталог проектов](https://github.com/nikita8334750/project-lab)
 
+[![CI](https://github.com/nikita8334750/car-ts-audio-fix/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nikita8334750/car-ts-audio-fix/actions/workflows/ci.yml) · [MIT](LICENSE) · [Релизы](https://github.com/nikita8334750/car-ts-audio-fix/releases)
+
+## Как это работает
+
+```mermaid
+flowchart LR
+    A["MKV"] --> B["FFprobe"] --> C["FFmpeg"] --> D["MPEG-TS"]
+```
+
+Интеграционный тест создаёт секундный ролик с тишиной, запускает CLI и проверяет через FFprobe сохранение MPEG-2 Video и переход с AAC на MP2.
+
 ## Как проверить совместимость
 
 Установите Python 3.11 или новее, FFmpeg и FFprobe. Из корня проекта выполните команды для установки и создания трёх коротких тестовых роликов.
